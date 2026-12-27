@@ -1,0 +1,5 @@
+source,n_reported,ultra_kcal_day,unprocessed_kcal_day,model_se_per_diet,difference_kcal_day,se_difference,url
+ClinicalTrials.gov NCT03407053,20,2963,2491,74.3,,,https://clinicaltrials.gov/study/NCT03407053?tab=results
+Hall et al. 2019 Table 2 DLW,19,2963,2491,74,,,https://doi.org/10.1016/j.cmet.2019.05.008
+Hall et al. 2019 Figure 2,20,,,,508,106,https://doi.org/10.1016/j.cmet.2019.05.008
+Hall et al. 2019 final week,20,,,,459,105,https://doi.org/10.1016/j.cmet.2019.05.008

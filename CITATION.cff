@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Ultra-Processed Diets and Energy Intake: Magnitude and Consistency of Within-Participant Differences in a Randomised Crossover Feeding Trial (analysis code and results)"
+type: software
+authors:
+  - family-names: Akonona
+    given-names: Samuel
+    orcid: "https://orcid.org/0009-0001-7171-6650"
+    affiliation: "Department of Nutrition and Food Science, University of Ghana"
+repository-code: "https://github.com/Akonona-Samuel/ultra-processed-diets"
+url: "https://akonona-samuel.github.io/Akonona-Samuel/ultra-processed-diets.html"
+license: MIT
+keywords:
+  - ultra-processed foods
+  - energy intake
+  - crossover trial
+  - secondary analysis
+  - reproducible research
